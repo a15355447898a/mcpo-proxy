@@ -1,0 +1,8 @@
+services:
+  mcpo:
+    image: a15355447898a/mcpo-proxy:latest
+    volumes:
+      - ./config.json:/app/config.json
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
